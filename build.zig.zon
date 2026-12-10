@@ -1,11 +1,11 @@
 .{
     .name = .skir_rpc,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0x5d3a56e66b8576b7,
     .minimum_zig_version = "0.15.0",
     .dependencies = .{
         .skir_client = .{
-            .path = "git+https://github.com/gepheum/skir-zig-client.git#dfd00df769789db4d3c8ebdb34f9e6dc17450153",
+            .path = "git+https://github.com/gepheum/skir-zig-client.git#ff95cf6cc8f0ff43982c16346d8f1a1bfbf131c3",
         },
     },
     .paths = .{
